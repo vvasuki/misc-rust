@@ -1,0 +1,8 @@
+[package]
+name = "land-overlay"
+version = "0.1.0"
+edition = "2021"
+description = "Demarcate a measured strip of an FMB parcel and emit a Google Earth/My Maps KML overlay plus a Leaflet preview (FMB coordinate-table input: lat,lon,easting,northing in UTM)"
+license = "MIT"
+
+[dependencies]

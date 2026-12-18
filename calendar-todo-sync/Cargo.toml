@@ -1,0 +1,14 @@
+[package]
+name = "calendar-todo-sync"
+version = "0.1.0"
+edition = "2021"
+description = "Sync checkbox TODO.md items (with Reminder dates) to Google Calendar events with email reminders"
+license = "MIT"
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+sha2 = "0.10"
